@@ -1,4 +1,4 @@
-# Casa Guake · Visor interactivo del sistema de bombeo (V3)
+# Casa Guake · Visor interactivo del sistema de bombeo (V4)
 
 Visor 3D de coordinación del sistema de agua presurizado de Casa Guake, Suesca, preparado el 7 de diciembre de 2026.
 
@@ -37,3 +37,8 @@ Textos y cifras según el documento `Suesca sistema de agua V2.docx` suministrad
 - `Suesca sistema de agua V2.docx` — explicación de cambios, ubicaciones, funcionamiento, presupuesto y materiales.
 
 Este repositorio contiene solo la versión publicada del visor, sin información privada adicional ni archivos originales de trabajo.
+
+## Versiones
+
+- **V4 (07-dic-2026):** caja de la bomba junto a la acometida; llaves de jardín en la misma zanja (4 por gravedad + 2 presurizadas, propuesta); presurizador nombrado igual en todo el visor; texto de la reductora; agua caliente solo a ducha y lavaplatos de la primera cabaña (decisión); observaciones con lo que falta definir; pestañas nuevas Presiones, Uso y alarmas y Mantenimiento; cifras clave y descarga del documento V2 en PDF (`docs/`).
+- **V3:** visor con fichas, cambios frente a SGE, funcionamiento, presupuesto y materiales.
